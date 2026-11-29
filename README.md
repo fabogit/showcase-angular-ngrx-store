@@ -1,4 +1,4 @@
-# showcase-angular-ngrx-store
+# angular-ngrx-store
 
 > An enterprise Angular 17 course management application showcasing predictable state management with NgRx Store, Effects, Entity adapters, and time-travel devtools.
 
@@ -8,13 +8,13 @@
 
 ## 📌 Architecture & Overview
 
-`angular-ngRx` demonstrates the implementation of the Redux pattern in modern Angular (v17) using the official `@ngrx` platform. It provides an enterprise-scale course and curriculum management interface backed by an embedded mock Node.js/Express REST server.
+`angular-ngrx-store` demonstrates the implementation of the Redux pattern in modern Angular (v17) using the official `@ngrx` platform. It provides an enterprise-scale course and curriculum management interface backed by an embedded mock Node.js/Express REST server.
 
 The application strictly enforces unidirectional data flow: user interactions dispatch strongly typed Actions, asynchronous side effects (HTTP calls, localStorage caching) are isolated within Effects, and state mutations are performed exclusively through pure Reducer functions. Entity normalization is streamlined via `@ngrx/entity`.
 
 ```
 +-------------------------------------------------------------------------+
-|                               angular-ngRx                              |
+|                           angular-ngrx-store                            |
 |                                                                         |
 |  [ Angular Component UI ]                                               |
 |         |                                                               |
